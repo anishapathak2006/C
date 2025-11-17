@@ -1,0 +1,104 @@
+#include <stdio.h>
+ int main() {
+
+/* int n = 6;
+ int i;
+ if (n <= 1)
+ {
+    printf("not prime\n");
+ }
+ for (i = 2; i < n; i++)
+ {
+   if (n % i == 0)
+        {
+            printf("its not prime\n");
+        }
+        else
+         {
+
+            printf("its prime\n");
+        }
+     }
+return 0;
+    }*/
+
+    /* int num=121;
+ int original=num;
+int res=0;
+ while (num!=0)
+ {
+    int lastD=   num%10;
+   res=  res*10+  lastD;
+   num=   num/10;
+        
+}
+if(original==res){
+    printf("palindron");
+}else{
+    printf("not ");
+ }
+  return 0;  
+ }*/
+
+
+
+   /* int n;
+    printf("Enter a number: ");
+    scanf("%d", &n);
+
+    int candidate = n + 1;   
+
+    while (1) {
+        int isPrime = 1;   
+
+        for (int i = 2; i * i <= candidate; i++) {
+            if (candidate % i == 0) {
+                isPrime = 0;   
+                break;
+            }
+        }
+
+        if (isPrime) {
+            printf("Next prime after %d is %d\n", n, candidate);
+            break;   
+        }
+
+        candidate++;   
+    }
+
+    return 0;
+}*/
+
+
+
+/*  int num;
+   scanf("%d",&num);
+        int original=num;
+      int res=0;
+     while (num!=0)
+     {
+          int lastDigit=num%10;
+     res=  res*10+  lastDigit;
+          num=num/10;
+
+      }
+      if(original==res){
+          printf("p");
+      }else{
+          printf("not");
+      }
+      return 0;
+    }*/
+
+    int i , n , fact=1;
+      printf("number:");
+      scanf("%d",&n);
+      for (i=1;i<=n;i++)
+    
+      {
+          fact=fact*i;
+      }
+      printf("Factorial=%d",fact);
+    }
+    return 0;
+}
